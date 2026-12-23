@@ -1,6 +1,7 @@
 This is a simple CSS modification for altstream.online, this literally does nothing else
 
-Firefox : The add-on is awaiting a review and can't be installed from https://addons.mozilla.org yet 
+Firefox : The add-on is awaiting a review and can't be installed from https://addons.mozilla.org yet.
+
 There is two solution to add the extension manually :
 1. Will not remain after a firefox restart :
     1. Download surn-altstream-css-mod-firefox.zip
