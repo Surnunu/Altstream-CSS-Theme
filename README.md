@@ -1,7 +1,7 @@
 This is a simple CSS modification for [altstream.online](https://altstream.online/), This does nothing else.
 
 
-Firefox : The add-on is awaiting a review and can't be installed from https://addons.mozilla.org yet.
+Firefox : You can install it from AMO directly : https://addons.mozilla.org/en-US/firefox/addon/altstream-online-css-theme/.
 
 There is two solution to add the extension manually :
 1. Will not remain after a firefox restart :
